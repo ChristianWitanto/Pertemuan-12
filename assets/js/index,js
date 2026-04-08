@@ -1,0 +1,74 @@
+let age = 20
+
+console.log("Umur saya")
+console.log(age)
+
+age = 25
+
+console.log(age)
+
+const nilaiUts = 0;
+
+console.log(nilaiUts);
+
+// nilaiUts = 20
+console.log(nilaiUts);
+
+let nama ="Christian Witanto"
+console.log(nama);
+console.log(`nama ${nama} umur ${age}`);
+
+let pi = 3.14
+let isAdmin = true 
+
+const a = 10
+const b = 2
+
+console.log(`a+b=${a+b}`);
+console.log(`a-b=${a-b}`);
+console.log(`a*b=${a*b}`);
+console.log(`a/b=${a/b}`);
+console.log(`a%b=${a%b}`);
+
+console.log(`${a}+${b}=${a+b}`);
+console.log(`${a}-${b}=${a-b}`);
+console.log(`${a}*${b}=${a*b}`);
+console.log(`${a}/${b}=${a/b}`);
+console.log(`${a}%${b}=${a%b}`);
+
+const hobi =[1,2,"tiga",4,"false"]
+console.log(hobi);
+console.log(hobi[2])
+console.log(hobi[4])
+
+const laptop ={
+    merek : "Macbook Pro",
+    tahun :2023
+}
+
+console.log(laptop);
+console.log(laptop.merek);
+console.log(laptop.tahun);
+
+const data =[{
+    id:1,
+    nama:"Budi",
+    hobi:["makan","tidur"],
+    matakuliah :{
+        kode_mk : "A123",
+        nama_mk : "WEB 1"
+        }
+    },
+    {
+    id:2,
+    nama:"Jhon",
+    hobi:["Berenang","lari"],
+    matakuliah :{
+        kode_mk : "B123",
+        nama_mk : "kalkulus 2"
+        }
+    }
+]
+console.log(data[0].nama);
+console.log(data[0].matakuliah.kode_mk);
+console.log(data[1].hobi[1])
